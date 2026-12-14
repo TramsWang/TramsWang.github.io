@@ -17,11 +17,11 @@ title: 关于我
 
 新动态：
 
+1. （2026.12.09）最近做 Agent Harness 有一些感悟，总结之与大家共同讨论[Skills Master 的设计感悟]({{ site.baseurl }}{% link _research_thoughts/2026-12-08-Skills Master 的设计感悟.md %})一篇
 1. （2026.08.17）假期四天与老婆同去无锡度假放松，得辄易款待，幸甚，遂发诗性，得[《望海潮》]({{ site.baseurl }}{% link _writing_poetry/2026-08-17-望海潮·无锡度假.md %})一篇
 1. （2026.07.27）我添加了[《基督山伯爵》]({{ site.baseurl }}{% link _writing_readings/外国文学.md %}#基督山伯爵)的书评
 1. （2026.01.03）我添加了[《问陶》]({{ site.baseurl }}{% link _writing_poetry/2026-01-03-问陶.md %})
 1. （2025.02.07）我的[一篇文章]({{ site.baseurl }}{% link _research/publications.md %})在SPE上发表啦
-1. （2025.01.02）我添加了[《回忆总是美好的》]({{ site.baseurl }}{% link _music_sheets/2024-10-20-回忆总是美好的.md %})钢琴谱
 
 ---
 

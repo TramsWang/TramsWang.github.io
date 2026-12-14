@@ -11,7 +11,7 @@ title: 履历
        <col span="1" style="width: 11%;">
     </colgroup>
 	<tr>
-	  <td>2018-03</td>
+	  <td>2019-02</td>
 	  <td>-</td>
 	  <td>2024-06</td>
 	  <td>University of New South Wales, Computer Science & Engineering</td>
@@ -36,13 +36,29 @@ title: 履历
 	</tr>
 </table>
 
-## 创业经历
+## 工作经历
 <table border="0">
     <colgroup>
        <col span="1" style="width: 11%;">
        <col span="1" style="width: 1%;">
        <col span="1" style="width: 11%;">
     </colgroup>
+	<tr>
+	  <td>2025-10</td>
+	  <td>-</td>
+	  <td>今</td>
+	  <td>上海深光地球科技有限公司</td>
+	  <td>大模型Agent，Agent Harness，知识库，数据工程</td>
+	  <td>Head of AI Research</td>
+	</tr>
+	<tr>
+	  <td>2025-01</td>
+	  <td>-</td>
+	  <td>2025-08</td>
+	  <td>海翼科（上海）智能装备有限公司</td>
+	  <td>大数据分析，知识库，大模型Agent</td>
+	  <td>首席数据科学家</td>
+	</tr>
 	<tr>
 	  <td>2018-08</td>
 	  <td>-</td>
@@ -87,6 +103,7 @@ title: 履历
 
 ## 研究方向
 
+- 大模型智能体（LLM Agent, Agent Harness）
 - 知识表示与推理（Knowledge Representation & Reasoning）
 - 规则挖掘（Rule Mining）
 - Inductive Logic Programming
